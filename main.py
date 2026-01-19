@@ -1,0 +1,1 @@
+print("Hello, Solonyna Bohdan, Computer Science2026")
